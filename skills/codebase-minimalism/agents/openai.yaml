@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codebase Minimalism"
+  short_description: "Упрощение кода и структуры проекта с замерами до и после"
